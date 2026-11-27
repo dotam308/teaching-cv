@@ -103,6 +103,18 @@ a {
   }
 }
 
+.avatar {
+  display: block;
+  width: 8.5rem;
+  height: 8.5rem;
+  margin: 0 0 1.25rem;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #f7f3ea;
+  box-shadow: 0 0 0 4px var(--coral), 0 12px 30px -10px rgba(0, 0, 0, 0.45);
+  background: #ece6dc;
+}
+
 .eyebrow {
   display: flex;
   align-items: center;
@@ -608,6 +620,22 @@ footer a {
 
   .hero h1 {
     font-size: 24pt;
+  }
+
+  .hero-main {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 1rem;
+    align-items: center;
+  }
+
+  .avatar {
+    grid-row: 1 / span 4;
+    width: 26mm;
+    height: 26mm;
+    margin: 0;
+    border: 0;
+    box-shadow: none !important;
   }
 
   .mark::after {
